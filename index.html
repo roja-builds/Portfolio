@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roja M — ECE student, Python and IoT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="veil" aria-hidden="true"></div>
+<header class="hero">
+  <div class="bar">
+    <div class="clock" aria-label="Local time in Madurai"><b id="clk">--:--:--</b><span id="dt"></span></div>
+    <button class="lamp" id="lamp" aria-pressed="true" aria-label="Lamp: switch the lights on or off">
+      <svg viewBox="-10 0 70 64" aria-hidden="true"><polygon class="beam" points="5,30 45,30 58,62 -8,62"/><path class="shade" d="M13 6h24l8 24H5z"/><rect class="rest" x="23" y="30" width="4" height="24"/><rect class="rest" x="14" y="54" width="22" height="6" rx="2"/></svg>
+      <span id="lampt">Lights on</span>
+    </button>
+  </div>
+  <h1>Roja M</h1>
+  <p class="role" aria-label="ECE student, Python learner, IoT builder"><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+  <p class="lead">Final-year Electronics and Communication Engineering student in Madurai, building Python and data skills for software engineer and technical support roles.</p>
+  <div class="links"><a class="btn main" href="#contact">Contact me</a><a class="btn" href="#doors">Open the doors</a><a class="btn" href="https://linkedin.com/in/roja-m-802b132a1" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/roja-builds" target="_blank" rel="noopener">GitHub</a></div>
+  <canvas id="art" role="img" aria-label="My name, ROJA, built from glowing particles that scatter when you touch them and then rebuild."></canvas>
+  <p class="tagline">Eager to solve. Excited to code. Come, let’s <a href="#contact">connect</a> together.</p>
+</header>
+
+<div class="stats"><div><b data-to="5">5</b><span>Projects</span></div><div><b data-to="6">6</b><span>Certificates</span></div><div><b data-to="1">1</b><span>Internship</span></div><div><b data-to="8.62" data-dec="2">8.62</b><span>CGPA</span></div></div>
+<div class="wall" id="doors">
+  <div class="head"><h2>Magic happens behind the doors</h2><p>One door for each part of my story. Swipe along the wall, open a door, then swipe inside to see the next item.</p></div>
+  <div class="doors">
+
+    <div class="door" style="--c:#C2410C"><div class="in" role="region" aria-label="Projects">
+      <h3>Projects</h3>
+      <div class="stack">
+        <div class="item"><h4>IoT-Based Predictive Drain Blockage Detection and Automatic Clearance System</h4><p>Blocked drains usually get cleared only after water has already backed up and flooded the street. This system uses IoT sensors to watch the drain and spot a blockage building up, then triggers an automatic clearing mechanism, so water keeps flowing without anyone checking by hand. It joins sensing, a controller and an actuator into one working loop, and I presented it as a paper at ICSIET 2026, NPR College of Engineering and Technology, Natham (April 28–29, 2026).</p><span class="tag">IoT</span><span class="tag">Research paper</span></div>
+        <div class="item"><h4>Inventory Management System</h4><p>A Python program that keeps track of stock so you can see what is available and what is running low. Pandas holds the inventory records and makes adding, updating, searching and summarising items easy, while NumPy handles the calculations. I built it on my own, and it is the main project on my resume.</p><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span></div>
+        <div class="item"><h4>PassGuard: Password Strength Checker</h4><p>Checks a password and tells you how strong it is, so weak choices are caught before they are used. It looks at the qualities that make a password hard to guess, such as length and the mix of characters, and gives clear feedback. Written in Python, with the code public on GitHub. <a href="https://github.com/roja-builds/password-strength-checker">View on GitHub</a>.</p><span class="tag">Python</span></div>
+        <div class="item"><h4>Alcohol Detection and Smart Vehicle Control System</h4><p>A safety system that senses alcohol and then controls the vehicle, so a driver who has been drinking cannot drive it. An alcohol sensor reads the driver’s condition, and the embedded controller uses that reading to decide whether the vehicle is allowed to run. It is built as a working hardware prototype.</p><span class="tag">Embedded</span><span class="tag">Hardware</span></div>
+        <div class="item"><h4>Pesticides Spray Robot</h4><p>A robot that sprays pesticide on crops, so a person does not have to handle the chemicals directly. It moves through the field and sprays on command, which protects the farmer’s health and saves time. It was recognized at National Science Day.</p><span class="tag">Robotics</span></div>
+      </div><button class="close">Close the door</button></div>
+      <button class="leaf" aria-expanded="false"><strong>Projects</strong><small>5 projects</small></button></div>
+
+    <div class="door" style="--c:#0F766E"><div class="in" role="region" aria-label="Skills">
+      <h3>Skills</h3>
+      <div class="stack">
+        <div class="item"><h4>Programming and web</h4><div class="skills"><span>Python</span><span>Java</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        <div class="item"><h4>Data</h4><div class="skills"><span>Pandas</span><span>NumPy</span><span>Data analytics</span><span>Data structures (learning)</span></div></div>
+        <div class="item"><h4>Hardware and cloud</h4><div class="skills"><span>IoT</span><span>Cloud computing with Python</span></div></div>
+        <div class="item"><h4>Also</h4><div class="skills"><span>Generative AI basics</span><span>Tamil</span><span>English</span></div></div>
+      </div>
+      <button class="close">Close the door</button></div>
+      <button class="leaf" aria-expanded="false"><strong>Skills</strong><small>4 groups</small></button></div>
+
+    <div class="door" style="--c:#BE185D"><div class="in" role="region" aria-label="Internship">
+      <h3>Internship</h3>
+      <div class="item"><h4>Cloud Computing Using Python</h4><p>Elysium Technologies Private Limited</p><div class="when">December 31, 2024 – January 17, 2025</div></div>
+      <button class="close">Close the door</button></div>
+      <button class="leaf" aria-expanded="false"><strong>Internship</strong><small>1 internship</small></button></div>
+
+    <div class="door" style="--c:#B45309"><div class="in" role="region" aria-label="Certifications">
+      <h3>Certifications</h3>
+      <div class="stack"><div class="item"><h4>Introduction to Data Analysis Using Python</h4><p>Google (Coursera) · Completed 2 October 2026</p><p><a href="https://coursera.org/verify/E79XT3NPT3MJ" target="_blank" rel="noopener">Verify this certificate</a></p></div><div class="item"><h4>Data Analytics with Python</h4><p>NPTEL, IIT Roorkee · Jan–Apr 2026 · 12-week course</p></div><div class="item"><h4>Generative AI Bootcamp</h4><p>Raam Academy / Raam TechLink · December 2025</p></div><div class="item"><h4>Basics of Python</h4><p>Infosys Springboard · Completed 20 August 2026</p><p><a href="https://verify.onwingspan.com" target="_blank" rel="noopener">Verify this certificate</a></p></div><div class="item"><h4>Introduction to Internet of Things</h4><p>NPTEL, IIT Kharagpur · Jan–Apr 2025 · 12-week course</p><span class="tag">Elite</span></div><div class="item"><h4>Introduction to Industry 4.0 and Industrial Internet of Things</h4><p>NPTEL, IIT Kharagpur · Jan–Apr 2025 · 12-week course</p><span class="tag">Elite</span></div></div><button class="close">Close the door</button></div>
+      <button class="leaf" aria-expanded="false"><strong>Certifications</strong><small>6 certificates</small></button></div>
+
+    <div class="door" style="--c:#1D4ED8"><div class="in" role="region" aria-label="Education">
+      <h3>Education</h3>
+      <div class="stack">
+        <div class="item"><h4>B.E. Electronics and Communication Engineering</h4><p>K.L.N. College of Engineering, Pottapalayam, Sivagangai</p><div class="when">Graduating 2027 · CGPA 8.62</div></div>
+        <div class="item"><h4>Higher Secondary (HSC)</h4><p>St. Joseph Matriculation Higher Secondary School</p><div class="when">2023 · 83.6%</div></div>
+        <div class="item"><h4>Secondary (SSLC)</h4><p>St. Joseph Matriculation Higher Secondary School</p><div class="when">2021 · 60%</div></div>
+      </div><button class="close">Close the door</button></div>
+      <button class="leaf" aria-expanded="false"><strong>Education</strong><small>3 levels</small></button></div>
+
+  </div>
+</div>
+
+<main>
+<section id="about"><h2>About</h2><div>
+  <p>I study Electronics and Communication Engineering at K.L.N. College of Engineering, Pottapalayam, Sivagangai, and graduate in 2027. My projects mix hardware sensing with Python, and I’m building my coding skills step by step through daily practice on Skillrack and LeetCode.</p>
+  <p>I’m looking for entry-level software engineer and technical support roles through campus placements. I work in Tamil and English.</p></div></section>
+<section id="contact" style="border-bottom:0"><h2>Contact</h2>
+  <ul style="list-style:none;margin:0;padding:0;display:grid;gap:.6rem">
+    <li>Email: <a href="mailto:mroja26113@gmail.com">mroja26113@gmail.com</a></li>
+    <li>LinkedIn: <a href="https://linkedin.com/in/roja-m-802b132a1">linkedin.com/in/roja-m-802b132a1</a></li>
+    <li>GitHub: <a href="https://github.com/roja-builds">github.com/roja-builds</a></li>
+    <li>Location: Madurai, Tamil Nadu</li></ul></section>
+<footer>© 2026 Roja M</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
